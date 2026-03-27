@@ -1,0 +1,76 @@
+section{
+    background: #C3D7E2;
+}
+
+.hospital img{
+    width: 100%;
+    height: 500px;
+    margin-top: 20PX;
+}
+
+.botoes{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: -30px;
+    z-index: 2;
+}
+
+button{
+    color: #f3f3f3;
+    border-style: none;
+    padding: 20px 40px;
+    font-size: 20px;
+}
+
+.a{
+    background: #75BEE3;
+    background: linear-gradient(90deg, rgba(117, 190, 227, 1) 14%, rgba(0, 106, 193, 1) 70%);
+}
+
+.b{
+    background: #7FC74E;
+    background: linear-gradient(90deg, rgba(127, 199, 78, 1) 0%, rgba(0, 94, 28, 1) 54%);
+}
+
+.icon img{
+    width: 50px;
+    height: auto;
+}
+
+.especial{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    color: #4e8bbe;
+}
+
+h1{
+    text-align: center;
+    color: #4e8bbe;
+    margin-top: 100px;
+}
+
+.box{
+    background: #f3f3f3;
+    padding: 20px;
+    width: 200px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.box img{
+    width: 100px;
+    height: auto;
+}
+
+.a:hover{
+    background: #005077;
+}
+
+.b:hover{
+    background: #215200;
+}

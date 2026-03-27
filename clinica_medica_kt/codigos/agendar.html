@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Médica KT - Agendar</title>
+    <link rel="stylesheet" href="../estilos/padrao.css">
+    <link rel="stylesheet" href="../estilos/agendar.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+            <img src="../imagens/logo.png" alt="logo">
+        </div>
+    </header>
+
+    <div class="voltar">
+        <a href="inicial_paciente.html" style="text-decoration: none;">←</a>
+    </div>
+
+    <main>
+        <div class="boxcad">
+            <img src="../imagens/calendario.png">
+
+            <div class="formulario">
+                <h1>Agendar Consulta</h1>
+
+                <form>
+                    <label><b>Paciente:</b></label><br>
+                    <input type="text"><br><br>
+
+                    <label><b>Especialidade:</b></label><br>
+                    <select>
+                        <option>Clínica Geral</option>
+                        <option>Cardiologia</option>
+                        <option>Pediatria</option>
+                        <option>Ginecologia</option>
+                    </select><br><br>
+
+                    <div class="form-grid">
+                        <div>
+                            <label><b>Data da Consulta:</b></label><br>
+                            <input type="date">
+                        </div>
+
+                        <div>
+                            <label><b>Horário:</b></label><br>
+                            <input type="time">
+                        </div><br>
+                    </div>
+    
+                    <label for="obs"><b>Observações:</b></label><br>
+                    <textarea id="obs" placeholder="Descreva algum sintoma ou observação"></textarea><br>
+
+                    <a href="lista_consulta.html" class="button"><b>Confirmar</b></a>
+                    
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div>
+        <footer>
+            <p><b>Contato: 4638-4710</b></p>
+
+            <p><b>© Copyright 2026 Clínica Médica K.T Todos os direitos reservados</b></p>
+        </footer>
+   </div>
+</body>
+</html>

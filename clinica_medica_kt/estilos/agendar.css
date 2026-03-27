@@ -1,0 +1,86 @@
+.boxcad{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.boxcad img{
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.formulario {
+    min-height: 550px;
+    min-width: 320px;
+    width: 700px;
+    max-width: 100%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    background: #c3d7e2;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #4e8bbe;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-top:5px;
+    font-size:16px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    width: 95%;
+}
+
+.formulario input, textarea, select{
+    width: 95%;
+    padding: 16px;
+    font-size: 16px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.formulario .button {
+    width: 70%;
+    padding: 18px;
+    font-size: 20px;
+    background-color: #4e8bbe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    align-self: center;
+    text-decoration: none;
+}
+
+select{
+    width: 98%;
+}
+
+.formulario button:hover {
+    background-color: #1e5e92;
+}

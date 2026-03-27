@@ -1,0 +1,94 @@
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 160px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+
+.box img{
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.formulario {
+    min-height: 550px;
+    min-width: 320px;
+    width: 700px;
+    max-width: 100%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    background: #c3d7e2;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h1 {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #4e8bbe;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+.link{
+    text-decoration: none;
+    padding-bottom: 5px;
+    color: black;
+    opacity: 50%;
+}
+
+.link:hover{
+    color: #4e8bbe;
+}
+
+label{
+    margin-top:5px;
+    font-size:20px;
+}
+
+.formulario input {
+    width: 95%;
+    padding: 18px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario .button {
+    width: 70%;
+    padding: 18px;
+    font-size: 20px;
+    background-color: #4e8bbe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    align-self: center;
+    text-decoration: none;
+}
+
+.formulario button:hover {
+    background-color: #1e5e92;
+}
+
+footer{
+    background: #4e8bbe;
+    text-align: center;
+    padding: 20px;
+    color: rgba(0, 0, 0, 0.5);
+}

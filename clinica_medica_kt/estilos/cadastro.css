@@ -1,0 +1,84 @@
+.boxcad{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.boxcad img{
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.formulario{
+    width: 800px;
+    max-width: 100%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    background: #c3d7e2;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h1{
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #4e8bbe;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+}
+
+.form-grid div {
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.formulario input {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario button {
+    width: 50%;
+    align-items: center;
+    margin-left: 25%;
+    padding: 14px;
+    font-size: 18px;
+    background-color: #4e8bbe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #1e5e92;
+}
+
+footer{
+    background: #4e8bbe;
+    text-align: center;
+    padding: 15px;
+    color: rgba(0, 0, 0, 0.5);
+}
